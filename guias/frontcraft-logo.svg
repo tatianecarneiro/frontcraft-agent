@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-labelledby="title desc">
+  <title id="title">Frontcraft</title>
+  <desc id="desc">Monograma F construído com blocos de interface, entre sinais de código, sobre fundo azul-petróleo.</desc>
+  <rect width="88" height="88" rx="22" fill="#123B40"/>
+  <path d="M25 33 15 44l10 11M63 33l10 11-10 11" fill="none" stroke="#75D6C0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 25h23v8H42v9h12v8H42v13h-8Z" fill="#F5F2E9"/>
+  <rect x="50" y="57" width="7" height="7" rx="1.5" fill="#F4AE78"/>
+</svg>

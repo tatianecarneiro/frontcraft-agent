@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "skills": {
+    "impeccable-refinement": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "folder": "_skills/design",
+      "upstreamCommit": "83c2c735777c68e30ea536ab9cc97f7843456945",
+      "upstreamPaths": [
+        "skill/reference/polish.md",
+        "skill/reference/distill.md",
+        "skill/reference/clarify.md"
+      ],
+      "updatePolicy": "manual-local-adaptation",
+      "note": "Adaptação local PT-BR: somente polish/distill/clarify, sem engine, hooks ou documentos upstream. Não substituir pela skill completa; revisar manualmente a origem e preservar os limites Frontcraft."
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "folder": "_skills/find-skills",
+      "computedHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf"
+    },
+    "angular-developer": {
+      "source": "angular/skills",
+      "sourceType": "github",
+      "skillPath": "angular-developer/SKILL.md",
+      "folder": "_skills/angular",
+      "computedHash": "b20b0c586bdc14f88265377031fad8f1763d899b64caca3a10ddf24cb5ac8e77"
+    },
+    "angular-architect": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "skillPath": "skills/angular-architect/SKILL.md",
+      "folder": "_skills/angular",
+      "computedHash": "bb4df7ee3ad3cc43838f417f2fc3e735470f82d78bbe0e5874bb12735d9ac302",
+      "note": "description manually sharpened after install — re-check after any npx skills update"
+    },
+    "modern-css": {
+      "source": "moderncss/skills",
+      "sourceType": "github",
+      "skillPath": "skills/modern-css/SKILL.md",
+      "folder": "_skills/css",
+      "computedHash": "70258bc87dac9b95b01ca45d3d49a3abf1700645e1d44a0af4a8ea2fb0391f4f",
+      "localFileHash": "d23b5d2c8ba971072bc39db0f0cd5e0438368f582cdfd25a184b21757c63edca",
+      "upstreamCommit": "215e4c879fc68c3a5251c9f580399937274e8407",
+      "note": "Replaced unlicensed-source copy with moderncss/skills (MIT). Local description narrows routing: not primary for dark-mode product decisions or Tailwind version guidance."
+    },
+    "css-architecture": {
+      "source": "aj-geddes/useful-ai-prompts",
+      "sourceType": "github",
+      "skillPath": "skills/css-architecture/SKILL.md",
+      "folder": "_skills/css",
+      "computedHash": "afbd9d491483b0ece46564fdaaf17b30990dfc83b1855aa6817ef3102a97ea91"
+    },
+    "design-system-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/ui-design/skills/design-system-patterns/SKILL.md",
+      "folder": "_skills/css",
+      "computedHash": "b6ba14bf8809ee027a3c4c9e88bdc71626eb7f68604b65dce000519d8e4ad458"
+    },
+    "tailwind-best-practices": {
+      "source": "ofershap/tailwind-best-practices",
+      "sourceType": "github",
+      "skillPath": "skills/tailwind-best-practices/SKILL.md",
+      "folder": "_skills/css/tailwindcss",
+      "computedHash": "6ad7276b158b035149ea6825b1f2babeca7bbd06f5cd74eae35c5c92d50fe003",
+      "note": "Local trigger restricted to detected/authorized v4; preserve existing v3 projects.",
+      "localFileHash": "57776c06f2f02079088a71d24277b5c107501173a08cdf976f22bd10c8be6b22"
+    },
+    "tailwindcss-development": {
+      "source": "laravel/boost",
+      "sourceType": "github",
+      "skillPath": ".ai/tailwindcss/3/skill/tailwindcss-development/SKILL.md",
+      "folder": "_skills/css/tailwindcss",
+      "computedHash": "9f8d2d6571d0f1890fed1771ce0a58b87368098d0703c8e546a79ce20893df9b",
+      "note": "Local trigger restricted to detected/authorized Tailwind v3; preserve version-aware documentation fallback.",
+      "localFileHash": "b7c616663f969371533c60dd54095862002b37271f7d2aab920f5173d4c956e5"
+    },
+    "design-tokens": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/design-tokens/SKILL.md",
+      "folder": "_skills/css",
+      "computedHash": ""
+    },
+    "type-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/type-audit/SKILL.md",
+      "folder": "_skills/css",
+      "computedHash": ""
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": "93f53fd1c0352d3d7ec17b8f73d7351bf76f4821e55d123c9d2abc2c53ba48e4"
+    },
+    "tailwind-theme-builder": {
+      "source": "jezweb/claude-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/frontend/skills/tailwind-theme-builder/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": "e8a9ac674406de2e6db9cbb09107a4d4e4ce02debbf556a4251bea73add0da12",
+      "note": "adapted locally for platform-neutral Tailwind v4 theming; preserve the generic trigger and no-assumption guidance after updates"
+    },
+    "color-mode-and-theme": {
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github",
+      "skillPath": "skills/color-mode-and-theme/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": "bbec09212ed054fa95de268b5ca9699be5cf6afe6740430f92c700bbb32be8d4"
+    },
+    "design-critique": {
+      "source": "anthropics/knowledge-work-plugins",
+      "sourceType": "github",
+      "skillPath": "design/skills/design-critique/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": "ef158c069ebac6747cfb9cefabdd3daaedbffd1cff1c359c46bcf303358cbb1e",
+      "updatePolicy": "manual-local-adaptation",
+      "note": "Adaptação local: link externo para CONNECTORS.md ajustado para guias/operations.md#mcps-opcionais."
+    },
+    "design-score": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/design-score/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": ""
+    },
+    "color-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/color-audit/SKILL.md",
+      "folder": "_skills/design",
+      "computedHash": ""
+    },
+    "frontend-ui-engineering": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
+      "folder": "_skills/ui-ux",
+      "computedHash": "cb4e981ecb5f701b451fc4e937a38049b49fd4523f213e06cffbd00b007060dc"
+    },
+    "wireframe-prototyping": {
+      "source": "aj-geddes/useful-ai-prompts",
+      "sourceType": "github",
+      "skillPath": "skills/wireframe-prototyping/SKILL.md",
+      "folder": "_skills/ui-ux",
+      "computedHash": "f3ecd86053011e0b34a1703cd0da969e39633e689cbd3542b7d818355658bfbd"
+    },
+    "design-system-governance": {
+      "source": "owl-listener/designer-skills",
+      "sourceType": "github",
+      "skillPath": "design-systems/skills/design-system-governance/SKILL.md",
+      "folder": "_skills/ui-ux",
+      "computedHash": "2dede738936589a0bb8c59a9bffb91504f1f55aa7ea0b5c03ed9ab176d064cd1"
+    },
+    "component-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/component-audit/SKILL.md",
+      "folder": "_skills/ui-ux",
+      "computedHash": ""
+    },
+    "flow-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/flow-audit/SKILL.md",
+      "folder": "_skills/ui-ux",
+      "computedHash": ""
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "folder": "_skills/acessibilidade",
+      "computedHash": "f3bc47f890f42a44db1007ab390709ec368e4b8c089baee6b0007182236ac474"
+    },
+    "wcag-accessibility": {
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github",
+      "skillPath": "skills/wcag-accessibility/SKILL.md",
+      "folder": "_skills/acessibilidade",
+      "computedHash": "f9223da93e1752555908b4d11494a1baafc750adcb90c9fbf9450185a2382e85",
+      "updatePolicy": "manual-local-adaptation",
+      "note": "Adaptação local: link externo de contraste para extract-design ajustado para color-audit e a11y-audit nativos."
+    },
+    "a11y-debugging": {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "skillPath": "skills/a11y-debugging/SKILL.md",
+      "folder": "_skills/acessibilidade",
+      "computedHash": "53a79829783f4fee58520d04a2f42f137a5ce478dd0c9a4423fe50ecb4384987"
+    },
+    "a11y-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/a11y-audit/SKILL.md",
+      "folder": "_skills/acessibilidade",
+      "computedHash": ""
+    },
+    "chrome-devtools": {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "skillPath": "skills/chrome-devtools/SKILL.md",
+      "folder": "_skills/devtools",
+      "computedHash": "1c9f606f44293f6ba22c197149cb0deaf133ded6a3f5d6743a55a8c90ffdf8b6",
+      "note": "adapted locally to remove Claude-only context metadata; preserve platform-neutral core after updates",
+      "localFileHash": "baf1b6c478e3d192348b1841e78fe7764100b848623c27d5bdb9b6ee86b718d7"
+    },
+    "debug-optimize-lcp": {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "skillPath": "skills/debug-optimize-lcp/SKILL.md",
+      "folder": "_skills/devtools",
+      "computedHash": "6d8a0d83f5375437d5b8375d85a4869141799ab5cb0286d2542441e5b0fbd2cc",
+      "note": "adapted locally to remove Claude-only context metadata; preserve platform-neutral core after updates",
+      "localFileHash": "765fd306a489d7b8ba3980ec9dc3a51fec84fd3a5ae993a694bf02df7afcfa5a"
+    },
+    "memory-leak-debugging": {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "skillPath": "skills/memory-leak-debugging/SKILL.md",
+      "folder": "_skills/devtools",
+      "computedHash": "a43e2037aecc34dcd87c97e26ac306e66b9249676802197bff1316ba84c1a8c7",
+      "note": "adapted locally to remove Claude-only context metadata; preserve platform-neutral core after updates",
+      "localFileHash": "9c9d34a1b975421f4143459a44794b1d40b86a50f55a9d911c21e4fc2dcd907b"
+    },
+    "troubleshooting": {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "sourceType": "github",
+      "skillPath": "skills/troubleshooting/SKILL.md",
+      "folder": "_skills/devtools",
+      "computedHash": "1cc4cc451bdc71e1748888d8bed68da2dfc886141bee4738598c926b1d95c137",
+      "note": "adapted locally to remove Claude-only context metadata; preserve platform-neutral core after updates",
+      "localFileHash": "cf5f56bd71fcfa871b124ff2636069045f10e3d6577a2eafabc8c71ab3bdf2cc"
+    },
+    "performance-profiler": {
+      "source": "onewave-ai/claude-skills",
+      "sourceType": "github",
+      "skillPath": "performance-profiler/SKILL.md",
+      "folder": "_skills/devtools",
+      "computedHash": "a3a975d7b8aca81655e08661da9e89275e778eff90dc9662539de2bc9d29549e"
+    },
+    "debug-strategies": {
+      "source": "authored locally (inspired by Kombai Debug Mode docs, not installed via npx skills add)",
+      "sourceType": "manual",
+      "skillPath": "",
+      "folder": "_skills/devtools",
+      "computedHash": ""
+    },
+    "mobile-responsiveness": {
+      "source": "hoodini/ai-agents-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-responsiveness/SKILL.md",
+      "folder": "_skills/responsividade",
+      "computedHash": "e42fd317d47d851a70b575b64ddf90660ded8a97f4f9b357ae747e0f97b58ec9"
+    },
+    "layout-audit": {
+      "source": "aboudjem/ui-ux-suite",
+      "sourceType": "github",
+      "skillPath": "skills/layout-audit/SKILL.md",
+      "folder": "_skills/responsividade",
+      "computedHash": ""
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "folder": "_skills/react",
+      "computedHash": "3286ace648b4d740317b9c1cb7fbd38600eaacc62a8b57ea5e06fd2992b5582e",
+      "updatePolicy": "manual-local-adaptation",
+      "note": "Adaptação local: caminhos de links relativos corrigidos para a subpasta rules/ em AGENTS.md."
+    },
+    "vercel-react-native-skills": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-native-skills/SKILL.md",
+      "folder": "_skills/react",
+      "computedHash": "aff91057282facb41ddc8873a482e19cfb928056fc32b350e1b084b16cb58dc2"
+    },
+    "vercel-react-view-transitions": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-view-transitions/SKILL.md",
+      "folder": "_skills/react",
+      "computedHash": "a7b2831ef90e3f3a75d6380ec5532988a1d1c9b2eb431a7e67ae2cb471030f41",
+      "updatePolicy": "manual-local-adaptation",
+      "note": "Adaptação local: caminhos de links relativos corrigidos para a subpasta references/ em AGENTS.md."
+    },
+    "vue-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "d208d79fbc8f1ccc8ebf670d0788635342c1a3019beef537e874dd60ed9d66ef"
+    },
+    "vue-debug-guides": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-debug-guides/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "17e6900054dc24ae9a3f8d8ef1b1c6c4b4099460d52a026a278cdddd9ac16535"
+    },
+    "vue-jsx-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-jsx-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "d86ef3bf2b619a056753374cfa4b03930d6ee393eda72e486e296e04aa07c892"
+    },
+    "vue-options-api-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-options-api-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "d4a8132d9dbe9dd0b94956980294d3db9661935bde60819f8b802ad276ddca6a"
+    },
+    "vue-pinia-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-pinia-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "bb5e33ec826389ca5d383bb001361ae7e1b55286af2b3870630d6c6a48f57066"
+    },
+    "vue-router-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-router-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "2131e4f3c487b0d05fdb431b4e74aa718976586840ce1c4c39d33698e85c4cd0"
+    },
+    "vue-testing-best-practices": {
+      "source": "vuejs-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vue-testing-best-practices/SKILL.md",
+      "folder": "_skills/vuejs",
+      "computedHash": "b536864c07c1b405d0af6d382d63f914d49c425b508764c2eee921c62a2fc494"
+    }
+  }
+}

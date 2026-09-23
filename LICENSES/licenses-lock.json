@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-09-17",
+  "scope": "Upstream license declarations and required notice texts; not legal certification or complete installation-history reconstruction.",
+  "sources": [
+    {
+      "source": "pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSES/pbakaus--impeccable.txt",
+      "evidenceUrl": "https://github.com/pbakaus/impeccable/blob/83c2c735777c68e30ea536ab9cc97f7843456945/LICENSE",
+      "upstreamCommit": "83c2c735777c68e30ea536ab9cc97f7843456945",
+      "reviewedAt": "2026-09-21",
+      "status": "declared",
+      "notes": "Adaptação local modificada dos três procedimentos; copyright 2025 Paul Bakaus preservado. NOTICE upstream refere-se somente a ios.md/android.md, não incluídos nesta adaptação."
+    },
+    {
+      "source": "aboudjem/ui-ux-suite",
+      "license": "MIT",
+      "licenseFile": "LICENSES/aboudjem--ui-ux-suite.txt",
+      "evidenceUrl": "https://github.com/Aboudjem/ui-ux-suite/blob/main/LICENSE",
+      "evidenceBlob": "c076de09a605ccaca0732bf200b556588abf1e7e",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "addyosmani/agent-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/addyosmani--agent-skills.txt",
+      "evidenceUrl": "https://github.com/addyosmani/agent-skills/blob/main/LICENSE",
+      "evidenceBlob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "aj-geddes/useful-ai-prompts",
+      "license": "MIT",
+      "licenseFile": "LICENSES/aj-geddes--useful-ai-prompts.txt",
+      "evidenceUrl": "https://github.com/aj-geddes/useful-ai-prompts/blob/main/LICENSE",
+      "evidenceBlob": "0ee53795ead06589eba36cb9c9eda6c0f3f828c8",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "angular/skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/angular--skills.txt",
+      "evidenceUrl": "https://raw.githubusercontent.com/angular/skills/c4fd76b3183ffbcf195e9e0a20742cc953fea0db/angular-developer/SKILL.md",
+      "evidenceBlob": null,
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "anthropics/knowledge-work-plugins",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSES/anthropics--knowledge-work-plugins.txt",
+      "evidenceUrl": "https://github.com/anthropics/knowledge-work-plugins/blob/main/LICENSE",
+      "evidenceBlob": "f53c679acba79cbb292961fd9fb9e87ca20eab22",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "anthropics/skills",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSES/anthropics--skills.txt",
+      "evidenceUrl": "https://raw.githubusercontent.com/anthropics/skills/34040c9c568585f6929bedeaad110ad08f079624/skills/frontend-design/LICENSE.txt",
+      "evidenceBlob": null,
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "chromedevtools/chrome-devtools-mcp",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSES/chromedevtools--chrome-devtools-mcp.txt",
+      "evidenceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/LICENSE",
+      "evidenceBlob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "dembrandt/dembrandt-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/dembrandt--dembrandt-skills.txt",
+      "evidenceUrl": "https://github.com/dembrandt/dembrandt-skills/blob/main/LICENSE",
+      "evidenceBlob": "c1d7dbe780519e911afa78937298b0dd8de037e1",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "hoodini/ai-agents-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/MIT.txt",
+      "evidenceUrl": "https://raw.githubusercontent.com/hoodini/ai-agents-skills/f7a43d8f852550a4f834240dc874cf9f56e7eec7/README.md",
+      "evidenceBlob": null,
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "jeffallan/claude-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/jeffallan--claude-skills.txt",
+      "evidenceUrl": "https://github.com/Jeffallan/claude-skills/blob/main/LICENSE",
+      "evidenceBlob": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "jezweb/claude-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/jezweb--claude-skills.txt",
+      "evidenceUrl": "https://github.com/jezweb/claude-skills/blob/main/LICENSE",
+      "evidenceBlob": "6ea2e76c813f12b078e82823703d58033a04fee2",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "laravel/boost",
+      "license": "MIT",
+      "licenseFile": "LICENSES/laravel--boost.txt",
+      "evidenceUrl": "https://github.com/laravel/boost/blob/main/LICENSE.md",
+      "evidenceBlob": "79810c848f8bdbd8f1629f46079ad482f33fc371",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "ofershap/tailwind-best-practices",
+      "license": "MIT",
+      "licenseFile": "LICENSES/ofershap--tailwind-best-practices.txt",
+      "evidenceUrl": "https://github.com/ofershap/tailwind-best-practices/blob/main/LICENSE",
+      "evidenceBlob": "2f2d5357d266257eb8edc4764ce5c1ee9a7aa07d",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "onewave-ai/claude-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/onewave-ai--claude-skills.txt",
+      "evidenceUrl": "https://github.com/OneWave-AI/claude-skills/blob/main/LICENSE",
+      "evidenceBlob": "ba9bc7348e3eeecac945972be16ccc1a6dd22f3d",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "owl-listener/designer-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/owl-listener--designer-skills.txt",
+      "evidenceUrl": "https://github.com/Owl-Listener/designer-skills/blob/main/LICENSE",
+      "evidenceBlob": "2f3f2b283f2116cf6927b85262269a1960bbff8a",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "moderncss/skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/moderncss--skills.txt",
+      "evidenceUrl": "https://github.com/moderncss/skills/blob/215e4c879fc68c3a5251c9f580399937274e8407/LICENSE",
+      "evidenceBlob": "215e4c879fc68c3a5251c9f580399937274e8407",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Official replacement for the previous modern-css source. MIT LICENSE retrieved at the recorded commit; local description narrows routing only."
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/MIT.txt",
+      "evidenceUrl": "https://raw.githubusercontent.com/vercel-labs/agent-skills/063bee94c3f4df8453406c830b0a7df0f2860278/README.md",
+      "evidenceBlob": null,
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "vercel-labs/skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/vercel-labs--skills.txt",
+      "evidenceUrl": "https://github.com/vercel-labs/skills/blob/main/LICENSE",
+      "evidenceBlob": "eabe3008f6c0275929faa8b07d406e82717648cc",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "vuejs-ai/skills",
+      "license": "MIT",
+      "licenseFile": "LICENSES/vuejs-ai--skills.txt",
+      "evidenceUrl": "https://github.com/vuejs-ai/skills/blob/main/LICENSE",
+      "evidenceBlob": "3f08a54d01249c8a7afd645b72f0786da7bc2d9b",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    },
+    {
+      "source": "wshobson/agents",
+      "license": "MIT",
+      "licenseFile": "LICENSES/wshobson--agents.txt",
+      "evidenceUrl": "https://github.com/wshobson/agents/blob/main/LICENSE",
+      "evidenceBlob": "326f0a55c96e672fedf9d807ca043c00df05ba0e",
+      "reviewedAt": "2026-09-17",
+      "status": "declared",
+      "notes": "Upstream license declaration checked; original installation commit is not fully reconstructed."
+    }
+  ]
+}

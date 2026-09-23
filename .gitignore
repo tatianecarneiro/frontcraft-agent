@@ -1,0 +1,25 @@
+# Local update candidates and nested upstream clones
+/updates/_downloads/
+/dist/
+
+# Secrets and local MCP configuration (examples remain versioned)
+.env
+.env.*
+!.env.example
+!.env.sample
+/.mcp.json
+/.mcp.local.json
+*.pem
+*.key
+
+# Runtime output and editor/OS artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+.kilo/
+
+# Project-specific records are not part of the reusable library
+/frontcraft-agent/

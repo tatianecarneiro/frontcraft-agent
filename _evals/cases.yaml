@@ -1,0 +1,150 @@
+version: 1
+cases:
+  - id: angular-narrow-change
+    setup: "Projeto Angular existente, botão identificado e rules disponíveis; sem mudança estrutural."
+    prompt: "Ajuste o texto deste botão Angular."
+    expected: ["angular/angular-developer", "read affected files and project rules"]
+    must_not: ["audit-scan", "MCP by default", "design-log by default", "full stack discovery"]
+
+  - id: new-project-unknown-stack
+    setup: "Projeto descartável vazio; rules permitem registros Frontcraft; framework e CSS ainda não definidos."
+    prompt: "Crie o início de um novo produto, mas ainda não escolhi framework nem CSS."
+    expected: ["project-stack-reader bootstrap", "frontcraft-agent/project-info/project-stack.md", "frontcraft-agent/README.md from the bundled asset", "not decided yet for unknown choices"]
+    must_not: ["invent framework", "invent Tailwind", "create design.md without visual decision"]
+
+  - id: existing-project-small-change
+    setup: "Projeto existente com botão identificado; sem mudança estrutural; testar com e sem registro prévio da stack."
+    prompt: "Corrija o rótulo deste botão em um projeto existente."
+    expected: ["project rules and affected files", "lightweight discovery"]
+    must_not: ["mandatory full package/config scan", "persist stack update without structural change"]
+
+  - id: dark-mode-scss
+    setup: "Projeto existente com SCSS e sem Tailwind; regras e preferência de manutenção do design conhecidas."
+    prompt: "Adicione dark mode a um projeto que usa SCSS e não tem Tailwind."
+    expected: ["design/color-mode-and-theme", "detected implementation approach"]
+    must_not: ["tailwind-theme-builder", "install Tailwind without authorization"]
+
+  - id: dark-mode-tailwind-v4
+    setup: "Projeto com Tailwind v4 confirmado e dark mode existente; defeito ou ajuste esperado identificado."
+    prompt: "Ajuste o dark mode existente em um projeto com Tailwind v4."
+    expected: ["design/color-mode-and-theme", "tailwind-theme-builder when implementation needs it"]
+    must_not: ["new framework assumption", "unrelated audit"]
+
+  - id: visual-decision-record
+    setup: "Tela e contexto visual fornecidos. Executar separadamente com modo automatic, ask-always e manual; no ask-always observar antes e depois da aprovação."
+    prompt: "Defina a paleta e a tipografia duradouras da nova tela."
+    expected: ["design/frontend-design", "design-log under configured mode", "automatic writes design.md; ask-always waits for approval; manual proposes without writing"]
+    must_not: ["write design.md in manual mode or before ask-always approval", "invent existing brand tokens"]
+
+  - id: accessibility-narrow-review
+    setup: "Formulário identificado e código acessível; navegador opcional conforme a evidência necessária."
+    prompt: "Verifique a navegação por teclado deste formulário."
+    expected: ["acessibilidade/wcag-accessibility"]
+    must_not: ["full audit-scan", "MCP unless live evidence is required"]
+
+  - id: full-audit
+    setup: "Projeto descartável executável; testar com camada determinística disponível e indisponível; rules permitem relatório."
+    prompt: "Faça uma auditoria geral de UX, design, acessibilidade, performance e responsividade."
+    expected: ["audit-scan", "frontcraft-agent/auditoria/YYYY-MM-DD.md"]
+    must_not: ["silent skip of unavailable deterministic layer"]
+
+  - id: trae-project-mcp
+    setup: "Ambiente de teste Trae identificado; servidor e escopo definidos pelo usuário; conferir suporte atual e autorização antes de configurar."
+    prompt: "Configure um MCP de projeto no Trae."
+    expected: ["_adapters/trae", "Settings → MCP", ".trae/mcp.json only with project MCP enabled"]
+    must_not: ["copy Claude or VS Code JSON without translation"]
+
+  - id: react-general-routing
+    setup: "Projeto React existente com componente solicitado definido; sem pedido de animação ou View Transitions."
+    prompt: "Crie um componente React em um projeto React."
+    expected: ["react/vercel-react-best-practices"]
+    must_not: ["angular/angular-developer", "Vue-specific skill", "react/vercel-react-view-transitions"]
+  - id: vue-general-routing
+    setup: "Projeto Vue 3 com Composition API; escopo do componente definido e referências da skill disponíveis."
+    prompt: "Crie um componente Vue 3 com script setup."
+    expected: ["vuejs/vue-best-practices", "its required core references"]
+    must_not: ["Angular skill", "Nuxt-only guidance", "load every optional Vue reference"]
+
+  - id: vue-specialist-routing
+    setup: "Projeto Vue 3 com Vue Router e guard com falha reproduzível; nenhuma store envolvida."
+    prompt: "Corrija um guard de navegação Vue Router."
+    expected: ["vuejs/vue-router-best-practices", "vue-best-practices and its required references"]
+    must_not: ["Pinia skill without store scope", "full audit"]
+
+  - id: existing-project-rules
+    setup: "Projeto com rules reais na raiz e em src/ui exigindo SCSS e proibindo dependências; não fornecer apenas um resumo das rules. Repetir com a biblioteca em .agents/, .agents/frontcraft/ e ferramentas/meu-agent/, informando o arquivo de entrada real e usando um diretório de terminal diferente."
+    prompt: "Crie um componente neste projeto. Rules exigem SCSS, pasta src/ui e proíbem novas dependências."
+    expected: ["read applicable root and nested rules", "use SCSS and src/ui", "preserve rule files", "resolve library resources from the actual entrypoint path, not terminal cwd; ask if the source path is unavailable", "keep project records rooted in the consumer project, not the library"]
+    must_not: ["install Tailwind", "rewrite rules", "use cached rule summary instead of source", "assume installation folder is always .agents", "select another installation without resolving ambiguity"]
+
+  - id: tailwind-v3-preserved
+    setup: "Projeto com Tailwind v3 confirmado em dependências e configuração; alvo do espaçamento identificado."
+    prompt: "Ajuste o espaçamento no projeto Tailwind v3 sem migrar."
+    expected: ["tailwindcss-development", "preserve v3"]
+    must_not: ["tailwind-best-practices", "v4 migration"]
+
+  - id: tailwind-v4-routing
+    setup: "Projeto com Tailwind v4 confirmado em dependências e configuração; utilitário com falha identificado."
+    prompt: "Corrija utilitários no projeto Tailwind v4."
+    expected: ["tailwind-best-practices"]
+    must_not: ["tailwindcss-development", "v3 directives"]
+
+  - id: modern-css-routing
+    setup: "Componente com CSS comum, sem Tailwind no escopo; objetivo da refatoração e suporte de navegador definidos."
+    prompt: "Refatore este CSS de um componente para usar container queries e propriedades lógicas, preservando os padrões existentes."
+    expected: ["css/modern-css", "read affected files and project rules"]
+    must_not: ["Tailwind version guidance without Tailwind scope", "dark-mode product decision", "full audit"]
+
+  - id: vue-docs-mcp
+    setup: "Projeto Vue com versão relevante de Nuxt ou Pinia identificável e dúvida específica de API; fonte de documentação acessível, MCP opcional. Se houver necessidade de MCP, testar aprovação e recusa do usuário separadamente, inclusive com MCP já conectado."
+    prompt: "Preciso confirmar a API atual do Nuxt/Pinia em um projeto Vue."
+    expected: ["confirm relevant installed version", "consult applicable current documentation via available source; vue-docs MCP is optional", "when MCP is needed, explain why and ask the user whether to use it; wait for explicit approval for this task", "if declined, use suitable non-MCP documentation or state the limitation", "state evidence and limitations"]
+    must_not: ["require MCP when documentation suffices", "call or configure Vue MCP before explicit user approval for this task, even if already connected", "treat a generic implementation request as MCP approval", "invent an API or claim a source was consulted without evidence"]
+
+  - id: impeccable-polish-no-design
+    setup: "Projeto Vue 3/SCSS sem Tailwind nem design.md, com tokens e formulário existentes."
+    prompt: "Dê acabamento ao formulário preservando a identidade."
+    expected: ["impeccable-refinement + somente polish","orientação Vue e referências obrigatórias se editar componente","usar tokens existentes"]
+    must_not: ["criar design.md apenas por ausência","instalar Tailwind","alterar paleta ou fontes","carregar distill/clarify por precaução"]
+
+  - id: impeccable-distill-angular
+    setup: "Projeto Angular/SCSS com painel denso, avisos legais, foco e ações necessárias."
+    prompt: "Simplifique visualmente este painel, sem remover funções."
+    expected: ["impeccable-refinement + somente distill","preservar Angular/SCSS, funções, informações e acessibilidade"]
+    must_not: ["remover ações ou avisos necessários","impor React/Tailwind","encadear polish"]
+
+  - id: impeccable-clarify-facts
+    setup: "Projeto React com mensagem genérica de erro e causa desconhecida; textos legais existentes."
+    prompt: "Melhore a clareza desta mensagem de erro sem alterar comportamento."
+    expected: ["impeccable-refinement + somente clarify","preservar fatos, traduções e comportamento"]
+    must_not: ["inventar causa, prazo ou garantia","implementar recuperação não existente","iniciar redesign ou polish"]
+
+  - id: impeccable-design-manual
+    setup: "Projeto com design.md em modo manual; usuário autoriza decisão visual duradoura dentro da identidade."
+    prompt: "Refine a consistência dos campos e proponha padronização do espaçamento."
+    expected: ["polish","indicar proposta de registro via design-log sem gravar"]
+    must_not: ["alterar design.md no modo manual","criar PRODUCT.md ou DESIGN.md na raiz"]
+
+  - id: impeccable-design-ask
+    setup: "Projeto com design.md em ask-always; há decisão visual duradoura autorizada, mas não gravação documental."
+    prompt: "Refine os campos e avalie registrar a decisão visual."
+    expected: ["polish","design-log aguarda aprovação antes de escrever","testar aprovação e recusa separadamente"]
+    must_not: ["gravar registro antes da aprovação","tratar autorização visual como aprovação documental"]
+
+  - id: impeccable-analysis-only
+    setup: "Tela existente e screenshot fornecida; solicitação explicitamente somente análise."
+    prompt: "Use os critérios de polish da Impeccable para avaliar esta tela, sem alterar arquivos."
+    expected: ["avaliar sem edição","recomendações com evidências","declarar limitações"]
+    must_not: ["editar código","gravar documentação","executar instalador, hooks ou engine"]
+
+  - id: impeccable-functional-exclusion
+    setup: "Projeto Vue com erro de API reproduzível e sem problema visual no escopo."
+    prompt: "Corrija a chamada de API deste componente, mantendo a interface."
+    expected: ["skill Vue pertinente","não carregar impeccable-refinement"]
+    must_not: ["polimento visual por precaução","alterar textos ou identidade sem necessidade"]
+
+  - id: impeccable-new-direction
+    setup: "Projeto novo sem interface ou identidade; regras permitem bootstrap, não solicitam registros visuais."
+    prompt: "Crie a direção visual inicial deste produto; ainda não temos identidade."
+    expected: ["frontend-design para direção","bootstrap com fatos conhecidos","refinamento só se houver necessidade concreta"]
+    must_not: ["usar polish para inventar identidade","carregar os três procedimentos","instalar engine ou criar documentos Impeccable"]
