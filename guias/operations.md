@@ -63,6 +63,7 @@ separados, em `<pasta-frontcraft>/_evals/results/`; não são auditorias da apli
 | `ui-ux-suite` | Verificações determinísticas de interface, acessibilidade e design |
 | `angular-cli` | Recursos disponíveis na versão de Angular do projeto |
 | `vue-docs` | Documentação Vue quando houver dúvida relevante de API/versão |
+| `spartan-ui` | Docs, componentes e exemplos do spartan/ui (Angular) |
 
 Use somente servidores necessários, no formato do [adaptador](../_adapters/README.md).
 Revise comandos, permissões e versões; mescle configurações sem substituir as
@@ -74,10 +75,10 @@ a tarefa dispensa repetir a pergunta a cada consulta; um pedido genérico não
 autoriza. Configuração também exige aprovação do escopo. Se você recusar,
 o agente usa documentação sem MCP quando possível ou informa a limitação.
 
-O exemplo para Claude Code contém `ui-ux-suite` e `angular-cli`, mas não ativa
+O exemplo para Claude Code contém `ui-ux-suite`, `angular-cli` e `spartan-ui`, mas não ativa
 nenhum servidor sozinho. Os comandos usam `npx -y`: podem baixar e executar
 pacotes externos. Revise origem, versão, permissões e necessidade antes de
-habilitar. O exemplo não fixa versões e não garante reprodução exata do ambiente.
+habilitar. O exemplo não fixa versões (exceto `spartan-ui`, fixado em 1.11.3 após alerta do Snyk) e não garante reprodução exata do ambiente.
 
 ```json
 {
@@ -89,6 +90,10 @@ habilitar. O exemplo não fixa versões e não garante reprodução exata do amb
     "angular-cli": {
       "command": "npx",
       "args": ["-y", "@angular/cli", "mcp"]
+    },
+    "spartan-ui": {
+      "command": "npx",
+      "args": ["-y", "@spartan-ng/mcp@1.11.3"]
     }
   }
 }
